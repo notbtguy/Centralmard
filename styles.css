@@ -16,6 +16,7 @@ a{color:inherit}p{margin:0 0 1em;max-width:68ch}
 .site-header.small .bar{height:64px}
 .mark{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:600;font-size:1.2rem;margin-right:auto}
 .mono{display:grid;place-items:center;width:34px;height:34px;background:var(--ink);color:var(--paper);font-weight:600;flex:0 0 auto}
+.mark-logo{width:34px;height:34px;border-radius:50%;display:block;flex:0 0 auto}
 .mark .word{white-space:nowrap}
 nav{display:flex;gap:24px}
 nav a,.link,.more a,.follow a,#contact a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .2s}
@@ -53,6 +54,10 @@ label{display:block;font-weight:600;margin-bottom:6px}
 .portrait{aspect-ratio:4/5;display:grid;place-items:center;background:var(--ink);color:var(--paper);font:400 3rem var(--serif);margin-bottom:14px}
 .people h3{margin:0}.people p{margin:0}
 footer{border-top:1px solid var(--hair);padding:32px 0;font-size:.9rem}footer p{margin:0 0 6px}
+.foot{display:flex;gap:16px;align-items:flex-start}
+.foot-logo{width:52px;height:52px;border-radius:50%;flex:0 0 auto;display:block}
+.motto{font-family:var(--serif);font-size:.78rem;letter-spacing:.16em;color:var(--teal);margin:12px 0 8px}
+@media (max-width:520px){.foot-logo{width:44px;height:44px}}
 .rv{opacity:1}.js .rv{opacity:0;transform:translateY(12px);transition:opacity .48s,transform .48s}.js .rv.in{opacity:1;transform:none}
 @media (max-width:860px){
 :root{--gap:56px}
@@ -65,6 +70,6 @@ footer{border-top:1px solid var(--hair);padding:32px 0;font-size:.9rem}footer p{
 .js .menu-btn{display:block}.js nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);flex-direction:column;padding:16px 24px;border-bottom:1px solid var(--hair)}
 .js nav.open{display:flex}.bar .btn{padding:10px 14px}.row{flex-direction:column}}
 @media (max-width:520px){.grid4{grid-template-columns:1fr}
-.bar{gap:8px}.mark{font-size:.95rem;gap:8px}.mono{width:30px;height:30px}
+.bar{gap:8px}.mark{font-size:.95rem;gap:8px}.mono{width:30px;height:30px}.mark-logo{width:30px;height:30px}
 .menu-btn{padding:7px 10px;font-size:.9rem}.bar .btn{padding:9px 12px;font-size:.85rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
