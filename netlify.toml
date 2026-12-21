@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "https://centralmard.com/*"
+  to = "https://www.centralmard.com/:splat"
+  status = 301
+  force = true
